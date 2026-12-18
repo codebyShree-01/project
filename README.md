@@ -1,6 +1,6 @@
 # Internship Class Repository
 
-A central repository containing all assignments, projects, exercises, and notes completed during my **[Internship Name / Role]** internship class at **[Company / Institution Name]**.
+A central repository containing all assignments, projects, exercises, and notes completed during my **[Python with AI]** internship class at **[Nalanda institute of technology]**.
 
 ## 📌 Overview
 
